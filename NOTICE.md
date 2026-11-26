@@ -2,7 +2,7 @@
 
 ## Base image and its components
 
-The service is built `FROM lscr.io/linuxserver/webtop:debian-kde-8ef9e32c-ls204@sha256:c5f9ce2a045d9bf4ed34993ad72c327c4b66e2e97ca8b021af9f95f1c70ea46a` (built 2026-11-03). The image is used as published by linuxserver.io. This repository contains no copy of its source files.
+The service is built `FROM ghcr.io/linuxserver/webtop:debian-kde-8ef9e32c-ls204@sha256:c5f9ce2a045d9bf4ed34993ad72c327c4b66e2e97ca8b021af9f95f1c70ea46a` (built 2026-11-03). The image is used as published by linuxserver.io. This repository contains no copy of its source files.
 
 | Component | Source | License | How it is used |
 |---|---|---|---|

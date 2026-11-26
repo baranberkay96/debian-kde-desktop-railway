@@ -7,7 +7,9 @@
 # The digest is the multi-arch index, identical on lscr.io, ghcr.io and
 # Docker Hub. To upgrade, replace tag and digest together with a newer
 # "debian-kde-<hash>-ls<n>" release and redeploy.
-FROM lscr.io/linuxserver/webtop:debian-kde-8ef9e32c-ls204@sha256:c5f9ce2a045d9bf4ed34993ad72c327c4b66e2e97ca8b021af9f95f1c70ea46a
+# Pulled from ghcr.io directly: lscr.io only redirects there, and a failed
+# redirect fails the whole build at this step.
+FROM ghcr.io/linuxserver/webtop:debian-kde-8ef9e32c-ls204@sha256:c5f9ce2a045d9bf4ed34993ad72c327c4b66e2e97ca8b021af9f95f1c70ea46a
 
 # Image defaults for Railway. Variables set on the Railway service win.
 #  - PUID/PGID 1000: fixed owner of the /config volume. Do not change them
